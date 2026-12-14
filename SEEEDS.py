@@ -271,10 +271,9 @@ def main():
                 print('ERROR, COMMAND DOES NOT EXIST')     #Displayed if you put in an unknown command
         elif input_mode == 'B':
             input_mode_b = input('B>')
-            #if input_mode_b == input('?'):    #Little random thing     #Little Stupid Thing Actually   ########Input B
-                print('something or nothing.')
+            #Input B is currently unused
             else:
-                print('ERROR, MISTYPE?')         #Displayed if you type an unknown command
+                print('INVALID COMMAND, MISTYPE?')         #Displayed if you type an unknown command
         elif input_mode == 'C':                            #if you type 'C' into MM
             input_mode_c = input('C>')                   #Display this
             if input_mode_c == 'moonlander':
