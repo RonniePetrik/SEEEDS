@@ -272,7 +272,7 @@ def main():
         elif input_mode == 'B':
             input_mode_b = input('B>')
             #Input B is currently unused
-            else:
+           else:
                 print('INVALID COMMAND, MISTYPE?')         #Displayed if you type an unknown command
         elif input_mode == 'C':                            #if you type 'C' into MM
             input_mode_c = input('C>')                   #Display this
